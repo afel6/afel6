@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5C518,50:1A1A2E,100:0D1117&height=220&section=header&text=Abdalraouf%20Alkabir&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Computer%20%26%20Petroleum%20Engineer%20%7C%20AI%20Agents%2C%20RAG%20%26%20Full-Stack%20Apps&descAlignY=58&descSize=17" alt="Abdalraouf Alkabir banner" />
+<img src="./banner.svg" alt="Abdalraouf Alkabir — Own the harness. Rent the model." width="100%" />
 
 [![GitHub followers](https://img.shields.io/github/followers/afel6?style=for-the-badge&logo=github&labelColor=1A1A2E&color=F5C518)](https://github.com/afel6?tab=followers)
 [![section-team stars](https://img.shields.io/github/stars/afel6/section-team?style=for-the-badge&logo=github&label=section-team%20stars&labelColor=1A1A2E&color=F5C518)](https://github.com/afel6/section-team/stargazers)
@@ -12,6 +12,8 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anaselkabir5@gmail.com)
 
 **Own the harness. Rent the model. Prove it with evidence.**
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=F5C518&center=true&vCenter=true&width=720&lines=AI+Agents+%7C+RAG+%7C+Full-Stack+Apps;Arabic+Document+AI+%7C+Offline+OCR;Petroleum+Engineering+%C3%97+Data+Science;Baseline+first.+Evidence+before+done.)](https://github.com/afel6)
 
 </div>
 
@@ -42,6 +44,30 @@ class AbdalraoufAlkabir:
     def rule(self):
         return "Baseline first. Evidence before done. Never invent a number."
 ```
+
+---
+
+## Own the Harness. Rent the Model.
+
+> **Sell the outcome, not the model.** Companies should own their data, tools, permissions, workflows and evidence — and rent whichever model is best this month. No vendor lock-in, no rebuild when prices rise.
+
+```mermaid
+flowchart LR
+    A[Company Data & Tools] --> B[Company-Owned Harness]
+    B --> C[Permissions & Approvals]
+    B --> D[Golden Tests & Audit]
+    B --> E[Replaceable Model Adapter]
+    E --> F[Claude]
+    E --> G[OpenAI]
+    E --> H[Gemini]
+    E --> I[Local / Open Model]
+```
+
+- 🔐 **Permission-locked agents** — every department sees only what it should
+- 📊 **Role dashboards** — admins, engineers and data scientists each get their view
+- 🧪 **Eval-gated switching** — same golden tasks, accuracy + cost per completed task, before any model swap
+- 🏠 **Private / local deployment** — schema + synthetic data for builders, real data never leaves the company
+- 🧭 **Ontology map** — entities, relationships, metrics and rules the agent can trust
 
 ---
 
@@ -144,6 +170,6 @@ class AbdalraoufAlkabir:
 
 **Open to collaboration on AI agents, RAG, and engineering software.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1A2E,100:F5C518&height=120&section=footer" alt="footer" />
+
 
 </div>
