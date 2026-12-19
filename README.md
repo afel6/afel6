@@ -49,7 +49,7 @@ class AbdalraoufAlkabir:
 
 <div align="center">
 
-![Contribution snake](https://raw.githubusercontent.com/afel6/afel6/output/snake-dark.svg)
+![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=afel6&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=F5C518&line=F5C518&point=ffffff)
 
 </div>
 
