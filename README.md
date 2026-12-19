@@ -168,7 +168,7 @@ flowchart LR
 
 <div align="center">
 
-**Open to collaboration on AI agents, RAG, and engineering software.**
+**Open to collaboration on AI agents, RAG, company harnesses, and engineering software.**
 
 
 
