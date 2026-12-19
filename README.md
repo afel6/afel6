@@ -1,35 +1,149 @@
-## Hi, I'm Raouf 👋
+<div align="center">
 
-[![GitHub followers](https://img.shields.io/github/followers/afel6)](https://github.com/afel6?tab=followers) [![GitHub stars](https://img.shields.io/github/stars/afel6/section-team)](https://github.com/afel6/section-team/stargazers) [![section-team release](https://img.shields.io/github/v/release/afel6/section-team)](https://github.com/afel6/section-team/releases)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5C518,50:1A1A2E,100:0D1117&height=220&section=header&text=Abdalraouf%20Alkabir&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Computer%20%26%20Petroleum%20Engineer%20%7C%20AI%20Agents%2C%20RAG%20%26%20Full-Stack%20Apps&descAlignY=58&descSize=17" alt="Abdalraouf Alkabir banner" />
 
-**Petroleum engineer building evaluated AI systems — agents, RAG, and offline OCR.**
+[![GitHub followers](https://img.shields.io/github/followers/afel6?style=for-the-badge&logo=github&labelColor=1A1A2E&color=F5C518)](https://github.com/afel6?tab=followers)
+[![section-team stars](https://img.shields.io/github/stars/afel6/section-team?style=for-the-badge&logo=github&label=section-team%20stars&labelColor=1A1A2E&color=F5C518)](https://github.com/afel6/section-team/stargazers)
+[![Profile views](https://komarev.com/ghpvc/?username=afel6&style=for-the-badge&color=F5C518&labelColor=1A1A2E)](https://github.com/afel6)
 
-I build applied AI systems and reproducible NLP evaluations. My background is in computer and petroleum engineering, and I work at PRC LIBYA.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdalraouf-alkabir-4a7967353)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/abdalraofelkabir2)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/raouf.el6)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anaselkabir5@gmail.com)
 
-Open to work and collaboration. Reach me on [Facebook](https://www.facebook.com/abdalraofelkabir2) or [Instagram](https://www.instagram.com/raouf.el6).
+**Own the harness. Rent the model. Prove it with evidence.**
 
-### Currently building
+</div>
 
-- **[section-team](https://github.com/afel6/section-team)** — a Claude Code plugin that delegates work to specialist agents and requires code review before handoff. On three unseen tasks, blind AI judges scored it **8.80 vs. 8.16** for plain Claude Code at about **2.2× the cost**. Both passed all hidden tests. [Held-out benchmark](https://github.com/afel6/section-team/blob/main/docs/benchmark-heldout-2026-11.md)
-- **[Folio OCR](https://github.com/afel6/folio-ocr)** — an offline OCR CLI and local review app for English and Arabic documents. It flags uncertain lines and unread regions before exporting TXT, DOCX, or JSON. [Evaluation](https://github.com/afel6/folio-ocr#results)
-- **[SovereignFin-3M](https://github.com/afel6/SovereignFin-3M)** — a local-first financial intelligence engine: agentic RAG over 10-K snippets, relational deep learning on a synthetic ERP database, and knowledge-graph retrieval, orchestrated with LangGraph.
+---
 
-### Measured NLP work
+## About Me
 
-- **[TURAS](https://github.com/Rxd3/TURAS)** — I owned integration and evaluation for Turkish parliamentary speech recognition, building the WER/CER evaluator, timing harness, validators, and submission verifier. The team's full Whisper fine-tune reduced normalized word error rate from **24.51% to 10.37%** on 636 clips scored against edited minutes. [Benchmark report](https://github.com/Rxd3/TURAS/blob/main/results/final/M4_M5_FINAL_REPORT.md)
-- **[NALTRA](https://github.com/Rxd3/NALTRA)** — I built classification and retrieval models and the evaluator for a bilingual research taxonomy benchmark. A calibrated linear SVM led the tested models at **0.558 English and 0.489 translated-Turkish micro-F1**. [Results](https://rxd3.github.io/NALTRA/results/)
-- **[RECAP](https://github.com/Rxd3/RECAP)** — I built the evaluator and audited utterance-end shortcuts for punctuation and capitalization restoration. The improved CRF scored **49.92 vs. 35.12 macro-F1** for the HMM on the primary test.
+```python
+class AbdalraoufAlkabir:
 
-### Engineering software
+    def __init__(self):
+        self.role = "Computer & Petroleum Engineer"
+        self.background = "Petroleum Research Center (2022–2026) · Freelancer since Sep 2026"
+        self.location = "Istanbul, Türkiye"
+        self.education = "BSc Computer Engineering, İstinye University (final year)"
+        self.thesis = "Company-owned AI harness, replaceable model — no vendor lock-in"
 
-- **[pvt-correlations](https://github.com/afel6/pvt-correlations)** — textbook black-oil PVT correlations in pure Python: Standing, Vasquez-Beggs, Glaso, and Beggs-Robinson, with a PVT table builder.
+    @property
+    def skills(self):
+        return {
+            "ai": ["AI Agents", "RAG", "LangGraph", "PyTorch", "Arabic Document AI / OCR"],
+            "full_stack": ["Python", "TypeScript", "FastAPI", "React", "PostgreSQL"],
+            "engineering": ["PVT / SCAL", "Reservoir Engineering", "Private / Local Deployment"],
+            "devops": ["Docker", "GitHub Actions", "Air-Gapped Systems"],
+        }
 
-### Tools
+    @property
+    def rule(self):
+        return "Baseline first. Evidence before done. Never invent a number."
+```
 
-Python · PyTorch · TypeScript · FastAPI · React · PostgreSQL · Docker
+---
 
-### University work
+## Contribution Graph
 
-- **[swe015-handwritten-digitizer](https://github.com/afel6/swe015-handwritten-digitizer)** — handwritten boxed-word digitizer: EMNIST CNN + n-gram + BERT MLM, INT8 quantized, with a FastAPI canvas app.
-- **[coe305-ml-project](https://github.com/afel6/coe305-ml-project)** — machine learning practical project: cross-validation, feature selection, PCA, K-Means, and tree ensembles.
-- **[submission-correctness](https://github.com/afel6/submission-correctness)** — a Claude skill to make sure the grader (human or AI agent) can install and run your project before the deadline.
+<div align="center">
+
+![Contribution snake](https://raw.githubusercontent.com/afel6/afel6/output/snake-dark.svg)
+
+</div>
+
+---
+
+## Open Source Impact
+
+### Published in the Anthropic Claude directory — live
+
+| Plugin | What it is | Stars |
+|---|---|---|
+| [**afel6 Specialist Team**](https://claude.ai/plugins/id/93397d54-290e-418e-8b18-1d1397637d99%40anthropic-plugin-directory) | Supervisor + specialist agents for Claude Code, review gate before handoff | ![stars](https://img.shields.io/github/stars/afel6/section-team?style=flat-square&labelColor=1A1A2E&color=F5C518) |
+| [**AI Engineering Skills**](https://github.com/afel6/afel6-ai-engineering-skills) | 40 reusable skills for measured, safe, shippable AI systems | ![stars](https://img.shields.io/github/stars/afel6/afel6-ai-engineering-skills?style=flat-square&labelColor=1A1A2E&color=F5C518) |
+| [**Defensive Audit Skills**](https://github.com/afel6/defensive-audit-skills) | 17 defensive-only security audit skills, written scope first | ![stars](https://img.shields.io/github/stars/afel6/defensive-audit-skills?style=flat-square&labelColor=1A1A2E&color=F5C518) |
+| [**Playful UI Skills**](https://github.com/afel6/playful-ui-skills) | Earned UI delight: guarded playful patterns, microinteractions | ![stars](https://img.shields.io/github/stars/afel6/playful-ui-skills?style=flat-square&labelColor=1A1A2E&color=F5C518) |
+
+---
+
+## Recently Shipped
+
+- 🚀 **afel6 Specialist Team v0.6.10** — published live in the Anthropic directory (Claude Code · Cowork · Claude apps)
+- 🛡️ **Arabic Family Verification** — free Arabic-first proposal against manipulated media and fake official documents: [repo](https://github.com/afel6/arabic-family-verification)
+- 🧠 **Company Harness** — sell the outcome, not the model: permission-locked agents, role dashboards, eval-gated model switching
+- 📄 **submission-correctness** — make sure the grader can install and run your project before the deadline
+
+---
+
+## My Products
+
+|  | Product | Description |
+|---|---|---|
+| 🤖 | [**section-team**](https://github.com/afel6/section-team) | Claude Code plugin: supervisor + specialist AI agents, review gate, Team Board. Blind judges: **8.80 vs 8.16** plain Claude Code on unseen tasks |
+| 🏥 | [**AegisMed-4M**](https://github.com/afel6/aegismed-4m) | Multi-tenant clinical LLM assistant: tenant-isolated RAG, guarded text-to-SQL, vision lab-report parsing, readmission prediction |
+| 💰 | [**SovereignFin-3M**](https://github.com/afel6/SovereignFin-3M) | Local-first financial intelligence: agentic RAG over 10-K, knowledge-graph retrieval, LangGraph |
+| 📑 | [**folio-ocr**](https://github.com/afel6/folio-ocr) | Offline English + Arabic OCR that flags what it is unsure of |
+| ✍️ | [**handwritten-digitizer**](https://github.com/afel6/handwritten-digitizer) | EMNIST CNN + n-gram + BERT re-ranking, INT8 quantized, FastAPI canvas |
+| 🛢️ | [**pvt-correlations**](https://github.com/afel6/pvt-correlations) | Textbook black-oil PVT correlations in pure Python |
+| 🌐 | [**CH2TR**](https://github.com/afel6/CH2TR) | Direct vs English-pivot machine translation, Chinese → Turkish |
+| 📊 | [**multi-domain-prediction-lab**](https://github.com/afel6/multi-domain-prediction-lab) | ML across domains with strict validation; advanced track in [reliable-prediction-lab](https://github.com/afel6/reliable-prediction-lab) |
+
+---
+
+## Measured Work
+
+- **[TURAS](https://github.com/Rxd3/TURAS)** — Turkish parliamentary speech recognition; team Whisper fine-tune cut normalized WER **24.51% → 10.37%** on 636 clips. I owned integration and evaluation.
+- **[NALTRA](https://github.com/Rxd3/NALTRA)** — bilingual taxonomy benchmark; calibrated linear SVM **0.558 EN / 0.489 TR micro-F1**.
+- **[RECAP](https://github.com/Rxd3/RECAP)** — punctuation restoration; improved CRF **49.92 vs 35.12 macro-F1** over HMM.
+
+---
+
+## Tech Stack
+
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### AI / ML & Data
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
+
+### Frameworks & DevOps
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+
+---
+
+## GitHub Stats
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=afel6&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F5C518&icon_color=F5C518)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=afel6&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F5C518)
+
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=afel6&theme=tokyonight&hide_border=true&background=0D1117&ring=F5C518&fire=F5C518&currStreakLabel=F5C518)
+
+</div>
+
+---
+
+## What I'm Building Next
+
+- **Hive Remote Control** — open-source Windows computer-use: brain outside, local Rust hands, approvals + audit
+- **Company harness for real companies** — permission-locked department agents, role dashboards, cost-per-completed-task proof
+- **Arabic family verification** — layered, zero-storage, family-safe
+
+<div align="center">
+
+**Open to collaboration on AI agents, RAG, and engineering software.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1A2E,100:F5C518&height=120&section=footer" alt="footer" />
+
+</div>
